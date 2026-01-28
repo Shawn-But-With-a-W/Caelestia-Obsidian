@@ -1,0 +1,278 @@
+:root {
+	--primary_paletteKeyColor: #{{primary_paletteKeyColor.hex}};
+	--secondary_paletteKeyColor: #{{secondary_paletteKeyColor.hex}};
+	--tertiary_paletteKeyColor: #{{tertiary_paletteKeyColor.hex}};
+	--neutral_paletteKeyColor: #{{neutral_paletteKeyColor.hex}};
+	--neutral_variant_paletteKeyColor: #{{neutral_variant_paletteKeyColor.hex}};
+	--background: #{{background.hex}};
+	--onBackground: #{{onBackground.hex}};
+	--surface: #{{surface.hex}};
+	--surfaceDim: #{{surfaceDim.hex}};
+	--surfaceBright: #{{surfaceBright.hex}};
+	--surfaceContainerLowest: #{{surfaceContainerLowest.hex}};
+	--surfaceContainerLow: #{{surfaceContainerLow.hex}};
+	--surfaceContainer: #{{surfaceContainer.hex}};
+	--surfaceContainerHigh: #{{surfaceContainerHigh.hex}};
+	--surfaceContainerHighest: #{{surfaceContainerHighest.hex}};
+	--onSurface: #{{onSurface.hex}};
+	--surfaceVariant: #{{surfaceVariant.hex}};
+	--onSurfaceVariant: #{{onSurfaceVariant.hex}};
+	--inverseSurface: #{{inverseSurface.hex}};
+	--inverseOnSurface: #{{inverseOnSurface.hex}};
+	--outline: #{{outline.hex}};
+	--outlineVariant: #{{outlineVariant.hex}};
+	--shadow: #{{shadow.hex}};
+	--scrim: #{{scrim.hex}};
+	--surfaceTint: #{{surfaceTint.hex}};
+	--primary: #{{primary.hex}};
+	--onPrimary: #{{onPrimary.hex}};
+	--primaryContainer: #{{primaryContainer.hex}};
+	--onPrimaryContainer: #{{onPrimaryContainer.hex}};
+	--inversePrimary: #{{inversePrimary.hex}};
+	--secondary: #{{secondary.hex}};
+	--onSecondary: #{{onSecondary.hex}};
+	--secondaryContainer: #{{secondaryContainer.hex}};
+	--onSecondaryContainer: #{{onSecondaryContainer.hex}};
+	--tertiary: #{{tertiary.hex}};
+	--onTertiary: #{{onTertiary.hex}};
+	--tertiaryContainer: #{{tertiaryContainer.hex}};
+	--onTertiaryContainer: #{{onTertiaryContainer.hex}};
+	--error: #{{error.hex}};
+	--onError: #{{onError.hex}};
+	--errorContainer: #{{errorContainer.hex}};
+	--onErrorContainer: #{{onErrorContainer.hex}};
+	--primaryFixed: #{{primaryFixed.hex}};
+	--primaryFixedDim: #{{primaryFixedDim.hex}};
+	--onPrimaryFixed: #{{onPrimaryFixed.hex}};
+	--onPrimaryFixedVariant: #{{onPrimaryFixedVariant.hex}};
+	--secondaryFixed: #{{secondaryFixed.hex}};
+	--secondaryFixedDim: #{{secondaryFixedDim.hex}};
+	--onSecondaryFixed: #{{onSecondaryFixed.hex}};
+	--onSecondaryFixedVariant: #{{onSecondaryFixedVariant.hex}};
+	--tertiaryFixed: #{{tertiaryFixed.hex}};
+	--tertiaryFixedDim: #{{tertiaryFixedDim.hex}};
+	--onTertiaryFixed: #{{onTertiaryFixed.hex}};
+	--onTertiaryFixedVariant: #{{onTertiaryFixedVariant.hex}};
+	--term0: #{{term0.hex}};
+	--term1: #{{term1.hex}};
+	--term2: #{{term2.hex}};
+	--term3: #{{term3.hex}};
+	--term4: #{{term4.hex}};
+	--term5: #{{term5.hex}};
+	--term6: #{{term6.hex}};
+	--term7: #{{term7.hex}};
+	--term8: #{{term8.hex}};
+	--term9: #{{term9.hex}};
+	--term10: #{{term10.hex}};
+	--term11: #{{term11.hex}};
+	--term12: #{{term12.hex}};
+	--term13: #{{term13.hex}};
+	--term14: #{{term14.hex}};
+	--term15: #{{term15.hex}};
+	--rosewater: #{{rosewater.hex}};
+	--flamingo: #{{flamingo.hex}};
+	--pink: #{{pink.hex}};
+	--mauve: #{{mauve.hex}};
+	--red: #{{red.hex}};
+	--maroon: #{{maroon.hex}};
+	--peach: #{{peach.hex}};
+	--yellow: #{{yellow.hex}};
+	--green: #{{green.hex}};
+	--teal: #{{teal.hex}};
+	--sky: #{{sky.hex}};
+	--sapphire: #{{sapphire.hex}};
+	--blue: #{{blue.hex}};
+	--lavender: #{{lavender.hex}};
+	--text: #{{text.hex}};
+	--subtext1: #{{subtext1.hex}};
+	--subtext0: #{{subtext0.hex}};
+	--overlay2: #{{overlay2.hex}};
+	--overlay1: #{{overlay1.hex}};
+	--overlay0: #{{overlay0.hex}};
+	--surface2: #{{surface2.hex}};
+	--surface1: #{{surface1.hex}};
+	--surface0: #{{surface0.hex}};
+	--base: #{{base.hex}};
+	--mantle: #{{mantle.hex}};
+	--crust: #{{crust.hex}};
+	--success: #{{success.hex}};
+	--onSuccess: #{{onSuccess.hex}};
+	--successContainer: #{{successContainer.hex}};
+	--onSuccessContainer: #{{onSuccessContainer.hex}};
+}
+
+.theme-dark, .theme-light {
+	/* --font-text-theme: insert-fonts-here; */
+	/* --font-interface-theme: insert-fonts-here */
+	--font-monospace-theme:
+		CaskaydiaCove Nerd Font Mono, JetBrainsMono Nerd Font, monospace;
+
+	/* headings */
+	--h1-color: var(--primary); /* remove for non-colored headings */
+	--h2-color: var(--primary);
+	--h3-color: var(--primary);
+	--h4-color: var(--primary);
+	--h5-color: var(--primary);
+	--h6-color: var(--primary);
+	--h1-size: 2em;
+	--h2-size: 1.618em;
+	--h3-size: 1.462em;
+	--h4-size: 1.318em;
+	--h5-size: 1.188em;
+	--h6-size: 1.076em;
+
+	/* background colors */
+	--background-primary: var(--surface); /* notes area */
+	--background-primary-alt: var(--surfaceContainer); /* settings cards */
+	--background-secondary: var(--surfaceContainer); /* sidebar */
+	--background-secondary-alt: var(--surfaceContainerHigh); /* top bar */
+	--background-modifier-hover: var(--inverseOnSurface); /* most button hovers e.g. sidebar */
+	--background-modifier-active-hover: var(--background-modifier-hover); /* idk */
+	--background-modifier-border: var(--outlineVariant); /* most visible borders (there's too many of them) */
+	--background-modifier-border-focus: var(--primary); /* border around search bar and tabbing through elements */
+	--background-modifier-error: var(--error); /* dangerous actions and "X" button */
+	--background-modifier-error-hover: var(--onErrorContainer)/* hovering on the clear button */;
+	--background-modifier-success: var(--successContainer); /* idk */
+	--background-modifier-message: var(--surfaceContainerLowest); /* hover tooltips and popups */
+	--background-modifier-form-field: var(--surface); /* text input background for settings/search */
+
+	/* normal colours (mainly for codeblock syntax highlighting) */
+	--color-red: var(--red);
+	--color-orange: var(--flamingo);
+	--color-yellow: var(--yellow);
+	--color-green: var(--green);
+	--color-cyan: var(--teal);
+	--color-blue: var(--blue);
+	--color-purple: var(--color-purple);
+	--color-pink: var(--pink);
+
+	/* interactive elements */
+	--interactive-normal: var(--surface); /* settings dropdowns */
+	--interactive-hover: var(--inverseOnSurface);
+	--interactive-accent: var(--primary); /* accented buttons and toggles */
+	--interactive-accent-hover: var(--primaryFixed);
+
+	/* text */
+	--text-normal: var(--onSurface);
+	--text-muted: var(--subtext0); /* unselected sidebar icons */
+	--text-faint: var(--subtext1); /* settings headings and text in searchbars */
+	--text-on-accent: var(--onPrimary);
+	--text-on-accent-inverted: var(--onPrimary); /* idk */
+	--text-success: var(--success); /* idk */
+	--text-warning: var(--onErrorContainer); /* idk */
+	--text-error: var(--error); /* idk */
+	--text-accent: var(--primary); /* links */
+	--text-accent-hover: var(--primaryFixed); /* hovered links */
+	--text-selection: var(--inversePrimary);
+	--text-highlight-bg: var(--inversePrimary);
+	--caret-color: var(--onSurface); /* blinking text cursor */
+
+	/* radii */
+	--radius-s: 10px;
+	--radius-m: 14px;
+	--radius-l: 18px;
+	--radius-xl: 2px;
+
+	/* checkboxes */
+	--checkbox-radius: 5px;
+	--checkbox-size: 16px;
+	--checkbox-marker-color: var(--onPrimary); /* color for the tick/check */
+	--checkbox-color: var(--primary); /* background of checked checkbox */
+	--checkbox-color-hover: var(--primaryFixed); /* background of checked checkbox on hover*/
+	--checkbox-border-color: var(--onSurface);
+	--checkbox-border-color-hover: var(--subtext0);
+	--checklist-done-decoration: line-through;
+	--checklist-done-color: var(--subtext0);
+
+	/* file drag */
+	--drag-ghost-background: var(--surfaceContainerLowest);
+	--drag-ghost-text-color: var(--onSurface);
+
+	/* modals, e.g. settings */
+	--modal-background: var(--surfaceContainer); /* settings sidebar */
+	--modal-border-color: var(--outlineVariant); /* settings border */
+	--modal-border-width: 2px;
+	--modal-radius: 15px;
+
+	/* prompts e.g. command prompt */
+	--prompt-border-color: var(--outlineVariant);
+	--prompt-border-width: 2px;
+
+	/* tabs */
+	--tab-background-active: var(--surface); /* there's some some difference between these */
+	--tab-text-color: var(--subtext0); /* but I forgor */
+	--tab-text-color-active: var(--primary);
+	--tab-text-color-focused: var(--subtext0);
+	--tab-text-color-focused-active: var(--primary);
+	--tab-text-color-focused-highlighted: var(--primary);
+	--tab-text-color-focused-active-current: var(--primary);
+	--tab-container-background: var(--surfaceContainer); /* idk */
+	--tab-divider-color: var(--outlineVariant);
+	--tab-outline-color: var(--primary);
+	--tab-outline-width: 1px;
+	--tab-curve: 10px;
+	--tab-radius: 10px;
+	--tab-radius-active: 10px;
+
+	/* input elements (mostly in settings) */
+	--button-radius: 10px;
+	--input-radius: 10px;
+	--input-border-width: 0px;
+	--toggle-border-width: 3px;
+	--toggle-width: 45px;
+	--toggle-radius: 20px;
+	--toggle-thumb-color: var(--inverseOnSurface);
+	--toggle-thumb-radius: 20px;
+	--toggle-thumb-height: 17px;
+	--toggle-thumb-width: 17px;
+	--slider-thumb-border-width: 2px;
+	--slider-thumb-border-color: var(--outlineVariant);
+	--slider-thumb-height: 30px;
+	--slider-thumb-width: 10px;
+	--slider-thumb-y: -12px;
+	--slider-track-height: 6px;
+
+	/* blockquotes */
+	--blockquote-background-color: transparent;
+	--blockquote-border-thickness: 3px;
+	--blockquote-border-color: var(--primary);
+	--blockquote-font-style: italic; /* only shows up in read view? */
+	--blockquote-color: var(--subtext1);
+
+	/* horizontal rule "---" */
+	--hr-color: var(--primary);
+	--hr-thickness: 2px;
+
+	/* tags */
+	--tag-color: var(--primary);
+	--tag-color-hover: var(--primaryFixed); /* doesn't work? */
+	--tag-background: var(--surfaceContainer);
+	--tag-background-hover: var(--surfaceVariant); /* doesn't work? */
+	--tag-radius: 10px;
+
+	/* ribbon (sidebar of sidebar) */
+	--ribbon-background: var(--surfaceContainerHigh);
+	--ribbon-background-collapsed: var(--surfaceContainerHigh);
+
+	/* scrollbar */
+	--scrollbar-bg: transparent;
+	--scrollbar-thumb-bg: var(--surfaceContainerHighest);
+	--scrollbar-active-thumb-bg: var(--primary);
+}
+
+/* overriding some variables in light mode */
+.theme-light {
+	/* hovers */
+	--background-modifier-hover: var(--surfaceDim); /* most button hovers e.g. sidebar */
+	--background-modifier-active-hover: var(--background-modifier-hover); /* idk */
+	--interactive-accent-hover: var(--onPrimaryFixedVariant); /* accented buttons and toggles */
+	--text-accent-hover: var(--onPrimaryFixedVariant); /* hovered links */
+	--checkbox-color-hover: var(--onPrimaryFixedVariant); /* background of checked checkbox on hover*/
+	--tag-color-hover: var(--onPrimaryFixedVariant); /* doesn't work? */
+	--tag-background-hover: var(--surfaceDim); /* doesn't work? */
+}
+
+/* popup text in upper-right corner */
+.notice {
+	color: var(--onSurface);
+}
